@@ -48,7 +48,7 @@ To run LGSM-WebGUI, you need the following software:
 ## Integrated Development Environment (IDE) Setup:
 
 You can choose from different IDEs for LGSM-WebGUI development:
-
+ This really is a personal choice.
 - [PyCharm Pro](https://www.jetbrains.com/pycharm/): A preferred option, offering comprehensive features.
 - [Visual Studio Code](https://code.visualstudio.com/): A suitable alternative for LGSM-WebGUI development.
   - Note: Personal preference plays a role in selecting the IDE.
