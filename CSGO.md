@@ -12,6 +12,7 @@ The game is available on platforms such as [Steam](https://store.steampowered.co
 ### Links
 * [Official Website](https://blog.counter-strike.net/)
 * [Steam Page](https://store.steampowered.com/app/730/CounterStrike_Global_Offensive/)
+* [LinuxGSM Page](https://linuxgsm.com/servers/csgoserver/)
 
 # Server Info
 ## System Requirements
