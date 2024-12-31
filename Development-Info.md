@@ -3,13 +3,16 @@
 ## Docker
 
 ### Commands
-1. `docker ps` - List all docker contaienrs.
-2. `docker rm XXX` - Remove the docker containers, enter the first 3 characters of the docker contaienr
+1. `docker ps` - List all docker containers.
+2. `docker rm XXX` - Remove the docker containers, enter the first 3 characters of the docker container.
 3. `docker images -a` - List all docker images.
 4. `docker rmi XXX` - Remove specific  docker image, enter the first 3 characters of the docker image.
-5. `docker image prune` - Remove all unused images
-6. `docker image prune -a` - remove all unused images (not just dangling ones)
-7. `docker rmi` - Removed all docker images (use with caution)
+5. `docker image prune` - Remove all unused images.
+6. `docker image prune -a` - remove all unused images (not just dangling ones).
+7. `docker rmi` - Removed all docker images (use with caution).
+8. `docker compose pull` - Update docker container.
+9. `docker compose up --build` - Rebuild the container.
+10. `docker-compose up -d` - start container in background.
 
 
 ## Software
