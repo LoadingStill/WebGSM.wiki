@@ -1,12 +1,24 @@
+# For development of WebGSM.
+
+## Docker
+
+### Commands
+1. `docker ps` - List all docker contaienrs.
+2. `docker rm XXX` - Remove the docker containers, enter the first 3 characters of the docker contaienr
+3. `docker images -a` - List all docker images.
+4. `docker rmi XXX` - Remove specific  docker image, enter the first 3 characters of the docker image.
+5. `docker image prune` - Remove all unused images
+6. `docker image prune -a` - remove all unused images (not just dangling ones)
+7. `docker rmi` - Removed all docker images (use with caution)
+
+
+## Software
+
+### Dependencies
 Every time we update the release branch, we need to update the requirments.txt
-
 to do this in the project terminal run
-
 `pip freeze > requirements.txt`
-
 Copy the output into the requirements.txt file, and you are good to push the files.
-
-
 
 To update pip requirements.txt.
 ```
