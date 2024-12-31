@@ -1,6 +1,5 @@
-# LGSM-WebGUI Setup Guide and Supported Environments
-
-This is a comprehensive guide in progress on setting up and running LGSM-WebGUI, along with the list of currently supported environments.
+WebGSM Setup Guide and Supported Environments
+This is a comprehensive guide in progress on setting up and running WebGSM, along with the list of currently supported environments.
 
 ## Supported Operating System:
 - [Debian 12](https://www.debian.org/download)
