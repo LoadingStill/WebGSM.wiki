@@ -1,13 +1,11 @@
 # LGSM-WebGUI Setup Guide and Supported Environments
 
-This is a comprehensive guide on setting up and running LGSM-WebGUI, along with the list of currently supported environments.
+This is a comprehensive guide in progress on setting up and running LGSM-WebGUI, along with the list of currently supported environments.
 
 ## Supported Operating System:
-
 - [Debian 12](https://www.debian.org/download)
 
 ### Debian 12 Installation Guide:
-
 You can choose from two guides for installation on Debian 12:
 
 - [LinuxTechi Guide](https://www.linuxtechi.com/how-to-install-debian-12-step-by-step/)
@@ -15,7 +13,7 @@ You can choose from two guides for installation on Debian 12:
 
 Both guides provide instructions for installing on a virtual machine (VM) or bare metal. Using a VM is recommended for easier management.
 
-### Running LGSM-WebGUI in a Virtual Machine:
+#### Running LGSM-WebGUI in a Virtual Machine:
 
 If you prefer a VM setup, you can use various hypervisors based on your operating system:
 
@@ -29,7 +27,7 @@ If you prefer a VM setup, you can use various hypervisors based on your operatin
 - [Gnome-Boxes](https://help.gnome.org/users/gnome-boxes/stable/)
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
-## Required Software:
+### Required Software:
 
 To run LGSM-WebGUI, you need the following software:
 
@@ -45,11 +43,11 @@ To run LGSM-WebGUI, you need the following software:
     - Open CMD
     - `python.exe -m pip install --upgrade pip`
 
-## Integrated Development Environment (IDE) Setup:
+### Integrated Development Environment (IDE) Setup:
 
 You can choose from different IDEs for LGSM-WebGUI development:
  This really is a personal choice.
-- [PyCharm Pro](https://www.jetbrains.com/pycharm/): A preferred option, offering comprehensive features.
+- [PyCharm Pro](https://www.jetbrains.com/pycharm/): My preferred option. They also have a [community version](https://www.jetbrains.com/pycharm/download/?section=windows) just scroll to the bottom of the page!
 - [Visual Studio Code](https://code.visualstudio.com/): A suitable alternative for LGSM-WebGUI development.
   - Note: Personal preference plays a role in selecting the IDE.
 
