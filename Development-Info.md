@@ -14,6 +14,15 @@
 
 ## Software
 
+
+### Git
+
+#### Submodules
+1. `git submodule add https://github.com/GameServerManagers/docker-gameserver.git docker-gameserver`
+2. To update the submodule `git submodule update --remote`
+
+
+
 ### Dependencies
 Every time we update the release branch, we need to update the requirments.txt
 to do this in the project terminal run
